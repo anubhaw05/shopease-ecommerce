@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <!-- 1. Brand ka Naam -->
+      <div class="logo">ShopEase</div>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Search products...">
+      </div>
+
+      <!-- 3. Cart Icon aur Count Badge -->
+      <div class="cart-btn" id="cart-icon">
+        🛒 Cart <span class="cart-badge" id="cart-count">0</span>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <h2>Our Products</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" onclick="filterProducts('All', this)">All</button>
+      <button class="filter-btn" onclick="filterProducts('Electronics', this)">Electronics</button>
+      <button class="filter-btn" onclick="filterProducts('Fashion', this)">Fashion</button>
+    </div>
+    <!-- JavaScript yahan saare product cards dalega -->
+    <div class="product-grid" id="product-list"></div>
+  </main>
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="close-cart">✖</button>
+    </div>
+    
+    <!-- Cart ke items yahan dikhenge -->
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-footer">
+      <h4>Total: ₹<span id="cart-total">0</span></h4>
+      <button class="checkout-btn" onclick="checkout()">Checkout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

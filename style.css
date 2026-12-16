@@ -1,0 +1,223 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b;
+    color: white;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+   
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #38bdf8;
+}
+search-box input {
+  width: 300px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.cart-btn {
+  position: relative;
+  cursor: pointer;
+  font-size: 1.1rem;
+  background-color: #334155;
+  padding: 8px 15px;
+  border-radius: 6px;
+  display: flex;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-badge {
+  background-color: #ef4444; /* Lal rang ka badge */
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 2px 7px;
+  border-radius: 50%; /* Gol shape ke liye */
+}
+@media (max-width: 600px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .search-box {
+    order: 3; /* Search bar neeche wali line mein aa jayega */
+    width: 100%;
+  }
+  .search-box input {
+    width: 100%;
+  }
+}
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.product-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  max-width: 300px;
+  width: 100%;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.product-card h3 {
+  margin: 12px 0 6px;
+  font-size: 1.1rem;
+}
+
+.product-card p {
+  color: #16a34a;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.add-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.add-btn:hover {
+  background-color: #1d4ed8;
+}
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: -400px; /* Shuru mein screen se bahar chhupa rahega */
+  width: 350px;
+  height: 100vh;
+  background: white;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: right 0.3s ease;
+  z-index: 200;
+  padding: 20px;
+}
+
+.cart-sidebar.active {
+  right: 0; /* Active class lagne par screen par slide hokar aayega */
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 15px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+  margin: 15px 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+  padding: 10px 0;
+}
+
+.qty-controls button {
+  padding: 2px 8px;
+  margin: 0 4px;
+  cursor: pointer;
+}
+
+.cart-footer {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 15px;
+}
+
+.checkout-btn {
+  width: 100%;
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border: 1px solid #cbd5e1;
+  background-color: white;
+  color: #1e293b;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  background-color: #f1f5f9;
+}
+
+.filter-btn.active {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
